@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stan na prodaju Majke Jevrosime, Stari grad 69 m² | Dobra prilika</title>
+<meta name="description" content="Lux trosoban stan 69 m² u ulici Majke Jevrosime, Stari grad, strogi centar Beograda. Dve spavaće sobe, dva kupatila, kompletno renoviran i namešten, četvrti sprat, uknjižen. Cena 375.000 € (5.435 €/m²).">
+<link rel="canonical" href="https://onepagesuccess-for-all.github.io/jevrosime/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="product">
+<meta property="og:title" content="Stan na prodaju — Majke Jevrosime, Stari grad, 69 m²">
+<meta property="og:description" content="Ekskluzivan lux stan od 69 m² u strogom centru Beograda — dve spavaće sobe, dva kupatila, kompletno renoviran, potpuno namešten i već izdat. Uknjižen. Cena 375.000 € (5.435 €/m²).">
+<meta property="og:url" content="https://onepagesuccess-for-all.github.io/jevrosime/">
+<meta property="og:image" content="https://onepagesuccess-for-all.github.io/jevrosime/images/1.jpg">
+<meta property="og:locale" content="sr_RS">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateListing",
+  "name": "Trosoban stan 69 m² — Majke Jevrosime, Stari grad",
+  "description": "Kompletno renoviran i potpuno opremljen lux trosoban stan realne površine 69 m², na poslednjem, četvrtom spratu zgrade stare gradnje u ulici Majke Jevrosime, u strogom centru Beograda. Dve spavaće sobe, dva kupatila, podno i centralno grejanje. Uknjižen 1/1.",
+  "url": "https://onepagesuccess-for-all.github.io/jevrosime/",
+  "datePosted": "2026-11-30",
+  "image": [
+    "https://onepagesuccess-for-all.github.io/jevrosime/images/1.jpg",
+    "https://onepagesuccess-for-all.github.io/jevrosime/images/90.jpg"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Majke Jevrosime",
+    "addressLocality": "Stari grad",
+    "addressRegion": "Beograd",
+    "addressCountry": "RS"
+  },
+  "floorSize": {
+    "@type": "QuantitativeValue",
+    "value": 69,
+    "unitCode": "MTK"
+  },
+  "numberOfRooms": 3,
+  "offers": {
+    "@type": "Offer",
+    "price": "375000",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "businessFunction": "https://schema.org/Sell",
+    "url": "https://onepagesuccess-for-all.github.io/jevrosime/"
+  },
+  "provider": {
+    "@type": "RealEstateAgent",
+    "name": "Dobra prilika Nekretnine",
+    "telephone": "+381641180879",
+    "email": "pismo@dobraprilika.com"
+  }
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* MOBILE FIX */
+html,body{overflow-x:hidden;margin:0;padding:0;width:100%;}
+
+:root {
+  --dark: #0a0a0f;
+  --dark2: #12121e;
+  --dark3: #1c1c2e;
+  --gold: #c9a84c;
+  --gold-light: #e8c97a;
+  --gold-dim: rgba(201,168,76,0.15);
+  --white: #f5f3ee;
+  --gray: #8a8a9a;
+  --border: rgba(201,168,76,0.2);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; overflow-x:hidden; }
+body { font-family:'Jost',sans-serif; background:var(--dark); color:var(--white); overflow-x:hidden; }
+
+/* NAV — logo only, no menu on any screen size */
+nav {
+  position:fixed; top:0; left:0; right:0; z-index:999;
+  padding:1.5rem 5%;
+  display:flex; align-items:center; justify-content:center;
+  border-bottom:1px solid rgba(201,168,76,.2);
+  transition:all .4s;
+  background:rgba(10,10,15,0.92);
+  backdrop-filter:blur(16px);
+}
+.nav-logo {
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.4rem; font-weight:300; letter-spacing:4px;
+  color:var(--white); text-decoration:none; text-transform:uppercase;
+}
+
+/* BREADCRUMB */
+.breadcrumb { padding:7.5rem 5% 0; font-size:.72rem; letter-spacing:.5px; color:var(--gray); }
+
+/* PROP HERO */
+.prop-hero { padding:2rem 5% 0; }
+.prop-badge {
+  display:inline-block; background:var(--gold); color:var(--dark);
+  font-size:.65rem; font-weight:600; letter-spacing:2px; text-transform:uppercase;
+  padding:.4rem 1rem; margin-bottom:1.25rem;
+  cursor:pointer; border:none; transition:filter .3s;
+}
+.prop-badge:hover { filter:brightness(1.1); }
+
+/* STAN MODAL — otvara se klikom na "Na prodaju" dugme, 3x veće polje */
+.stan-modal-overlay {
+  display:none; position:fixed; inset:0; z-index:1200;
+  background:rgba(10,10,15,0.85); backdrop-filter:blur(6px);
+  align-items:center; justify-content:center;
+  animation:stanFadeIn .3s ease;
+}
+.stan-modal-overlay.active { display:flex; }
+.stan-modal-box {
+  display:inline-block; background:var(--gold); color:var(--dark);
+  font-size:1.95rem; font-weight:600; letter-spacing:6px; text-transform:uppercase;
+  padding:1.2rem 3rem; box-shadow:0 20px 60px rgba(0,0,0,.5);
+  animation:stanPop .35s ease;
+}
+@keyframes stanFadeIn { from{opacity:0;} to{opacity:1;} }
+@keyframes stanPop { from{transform:scale(.7); opacity:0;} to{transform:scale(1); opacity:1;} }
+.prop-title {
+  font-family:'Cormorant Garamond',serif; font-weight:300;
+  font-size:clamp(1.8rem,3.6vw,2.9rem); line-height:1.15; margin-bottom:.75rem; max-width:820px;
+}
+.prop-loc { color:var(--gray); font-size:.85rem; margin-bottom:1.75rem; }
+.prop-loc span { color:var(--gold); }
+
+.prop-main-img { width:100%; aspect-ratio:16/9; overflow:hidden; margin-bottom:1.5rem; background:var(--dark2); }
+.prop-main-img img { width:100%; height:100%; object-fit:cover; display:block; }
+
+.prop-price-row {
+  display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1.5rem;
+  padding-bottom:2rem; margin-bottom:2rem; border-bottom:1px solid var(--border);
+}
+.prop-price { font-family:'Cormorant Garamond',serif; font-size:2.6rem; color:var(--gold); font-weight:400; line-height:1; }
+.prop-price-sqm { color:var(--gray); font-size:.85rem; margin-top:.4rem; }
+.prop-btns { display:flex; gap:1rem; flex-wrap:wrap; }
+
+/* SPECS STRIP */
+.prop-specs {
+  display:grid; grid-template-columns:repeat(6,1fr); gap:1px; background:var(--border);
+  margin:0 5% 5rem;
+}
+.spec-box { background:var(--dark2); padding:1.75rem 1.25rem; text-align:center; }
+.spec-box .ic { font-size:1.3rem; margin-bottom:.6rem; }
+.spec-box .val { font-family:'Cormorant Garamond',serif; font-size:1.15rem; color:var(--white); }
+.spec-box .lbl { font-size:.62rem; letter-spacing:1px; text-transform:uppercase; color:var(--gray); margin-top:.25rem; }
+@media (max-width:900px) { .prop-specs { grid-template-columns:repeat(3,1fr); } }
+@media (max-width:520px) { .prop-specs { grid-template-columns:repeat(2,1fr); } }
+
+/* FEATURES */
+#prop-features { background:var(--dark2); padding:5rem 5%; }
+.section-eyebrow {
+  font-size:.65rem; letter-spacing:3px; text-transform:uppercase;
+  color:var(--gold); display:flex; align-items:center; gap:1rem; margin-bottom:1rem;
+}
+.section-eyebrow::before { content:''; width:30px; height:1px; background:var(--gold); }
+.section-title {
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(1.8rem,3.2vw,2.6rem); font-weight:300; line-height:1.15;
+  color:var(--white); margin-bottom:2.5rem;
+}
+.section-title em { font-style:italic; color:var(--gold); }
+.feat-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border); }
+.feat-card { background:var(--dark3); padding:2.25rem 1.75rem; }
+.feat-ic { font-size:1.4rem; margin-bottom:1rem; }
+.feat-title { font-family:'Cormorant Garamond',serif; font-size:1.2rem; margin-bottom:.5rem; color:var(--white); }
+.feat-desc { color:var(--gray); font-size:.82rem; line-height:1.7; font-weight:300; }
+@media (max-width:900px) { .feat-grid { grid-template-columns:1fr 1fr; } }
+@media (max-width:560px) { .feat-grid { grid-template-columns:1fr; } }
+
+/* GALLERY */
+#prop-gallery { padding:6rem 5%; }
+.gal-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:.85rem; }
+.gal-grid > div { display:block; aspect-ratio:4/3; overflow:hidden; background:var(--dark2); }
+.gal-grid img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .4s ease; }
+.gal-grid > div:hover img { transform:scale(1.05); }
+@media (max-width:900px) { .gal-grid { grid-template-columns:repeat(3,1fr); } }
+@media (max-width:600px) { .gal-grid { grid-template-columns:repeat(2,1fr); } }
+
+.gal-grid > div.gal-extra { display:none; }
+.gal-grid.show-all > div.gal-extra { display:block; }
+.gal-more-wrap { text-align:center; margin-top:1.75rem; }
+.gal-more-btn {
+  background:transparent; border:1px solid rgba(201,168,76,0.5); color:var(--white);
+  padding:.9rem 2rem; font-family:'Jost',sans-serif; font-size:.72rem; font-weight:500;
+  letter-spacing:2px; text-transform:uppercase; cursor:pointer; transition:all .3s;
+}
+.gal-more-btn:hover { border-color:var(--gold); color:var(--gold); }
+
+/* VIDEO */
+.video-wrap { margin-top:4rem; }
+.video-thumb {
+  position:relative; display:block; width:100%; max-width:900px; aspect-ratio:16/9;
+  overflow:hidden; background:var(--dark2); border:1px solid var(--border);
+}
+.video-thumb img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .4s ease; }
+.video-thumb:hover img { transform:scale(1.03); }
+.video-thumb::after { content:''; position:absolute; inset:0; background:rgba(10,10,15,.25); }
+.play-btn {
+  position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); z-index:2;
+  width:78px; height:78px; border-radius:50%; background:var(--gold); color:var(--dark);
+  display:flex; align-items:center; justify-content:center; font-size:1.7rem; padding-left:6px;
+  box-shadow:0 10px 30px rgba(0,0,0,.45);
+}
+.video-note { margin-top:1rem; font-size:.98rem; font-weight:600; color:var(--white); line-height:1.5; max-width:900px; }
+@media (max-width:600px) { .play-btn { width:62px; height:62px; font-size:1.35rem; } }
+
+/* DESCRIPTION */
+#prop-details { background:var(--dark2); padding:6rem 5%; display:grid; grid-template-columns:1.5fr 1fr; gap:4rem; align-items:start; }
+.prop-desc p { color:var(--gray); font-size:.92rem; line-height:1.75; font-weight:300; margin-bottom:.7rem; }
+.prop-desc strong { color:var(--white); font-weight:500; }
+.prop-desc .desc-lead { color:var(--white); font-weight:500; font-size:1rem; line-height:1.5; margin-bottom:.4rem; }
+.prop-desc .desc-sub { color:var(--gold); font-size:.8rem; letter-spacing:1px; line-height:1.5; margin-bottom:1rem; }
+.prop-desc h3 {
+  font-family:'Jost',sans-serif; font-size:.74rem; font-weight:600; letter-spacing:2px; text-transform:uppercase;
+  color:var(--gold); line-height:1.5; margin:1.6rem 0 .5rem;
+}
+.prop-desc ul { color:var(--gray); font-size:.92rem; line-height:1.65; font-weight:300; margin:.2rem 0 .8rem 1.2rem; }
+.prop-desc li { margin-bottom:.15rem; }
+.prop-desc .desc-price { font-family:'Cormorant Garamond',serif; font-size:1.6rem; color:var(--gold); margin:1.4rem 0 .5rem; }
+
+.char-table { margin-top:2.5rem; border-top:1px solid var(--border); }
+.char-row { display:flex; justify-content:space-between; gap:1.5rem; padding:.85rem 0; border-bottom:1px solid var(--border); font-size:.85rem; }
+.char-row .k { color:var(--gray); }
+.char-row .v { color:var(--white); text-align:right; }
+
+@media (max-width:900px) { #prop-details { grid-template-columns:1fr; gap:2.5rem; } }
+
+/* LIGHTBOX */
+.lightbox {
+  display:none; position:fixed; inset:0; z-index:9999;
+  background:rgba(10,10,15,0.97); align-items:center; justify-content:center;
+  padding:2rem; touch-action:pinch-zoom; overscroll-behavior:contain;
+  -webkit-user-select:none; user-select:none;
+}
+.lightbox.open { display:flex; }
+.lightbox img {
+  max-width:92vw; max-height:88vh; object-fit:contain; display:block;
+  box-shadow:0 20px 60px rgba(0,0,0,.5);
+  -webkit-user-drag:none; will-change:transform;
+}
+.lightbox.loading::after {
+  content:''; position:absolute; top:50%; left:50%; width:38px; height:38px; margin:-19px 0 0 -19px;
+  border:2px solid var(--border); border-top-color:var(--gold); border-radius:50%;
+  animation:lbSpin .8s linear infinite; pointer-events:none;
+}
+@keyframes lbSpin { to { transform:rotate(360deg); } }
+.lightbox-close {
+  position:absolute; top:1.5rem; right:2rem; z-index:3;
+  background:rgba(10,10,15,.6); border:1px solid var(--border); color:var(--white);
+  width:44px; height:44px; font-size:1.4rem; line-height:1; cursor:pointer;
+  display:flex; align-items:center; justify-content:center; transition:all .2s;
+}
+.lightbox-close:hover { border-color:var(--gold); color:var(--gold); }
+.lightbox-nav {
+  position:absolute; top:50%; transform:translateY(-50%); z-index:3;
+  background:rgba(10,10,15,.6); border:1px solid var(--border); color:var(--white);
+  width:48px; height:48px; font-size:1.4rem; cursor:pointer;
+  display:flex; align-items:center; justify-content:center; transition:all .2s;
+}
+.lightbox-nav:hover { border-color:var(--gold); color:var(--gold); }
+.lightbox-prev { left:1.5rem; }
+.lightbox-next { right:1.5rem; }
+.lightbox-counter {
+  position:absolute; bottom:1.5rem; left:50%; transform:translateX(-50%);
+  color:var(--gray); font-size:.78rem; letter-spacing:1px; z-index:3;
+}
+.prop-main-img { cursor:pointer; }
+.gal-grid > * { cursor:pointer; }
+/* dok se slika učitava: zlatni "shimmer" umesto praznog polja i bez teksta slike */
+.prop-main-img, .gal-grid > div {
+  background:linear-gradient(100deg, var(--dark2) 30%, #23233a 50%, var(--dark2) 70%);
+  background-size:300% 100%; animation:imgShimmer 1.4s ease-in-out infinite;
+}
+.prop-main-img img, .gal-grid img { color:transparent; opacity:0; transition:opacity .4s ease, transform .4s ease; }
+.prop-main-img img.loaded, .gal-grid img.loaded { opacity:1; }
+@keyframes imgShimmer { from{background-position:100% 0;} to{background-position:0 0;} }
+@media (max-width:640px) {
+  .lightbox { padding:0; }
+  .lightbox img { max-width:100vw; max-height:82vh; box-shadow:none; }
+  .lightbox-nav { width:38px; height:38px; font-size:1.1rem; }
+  .lightbox-prev { left:.5rem; }
+  .lightbox-next { right:.5rem; }
+  .lightbox-close { top:1rem; right:1rem; width:38px; height:38px; }
+}
+
+/* LOKACIJA / MAPA */
+#prop-map { padding:6rem 5%; }
+.map-wrap {
+  width:100%; aspect-ratio:16/7; overflow:hidden;
+  border:1px solid var(--border); background:var(--dark2); display:block;
+}
+.map-wrap iframe { width:100%; height:100%; border:0; display:block; }
+@media (max-width:700px) { .map-wrap { aspect-ratio:4/5; } }
+
+/* FOOTER */
+footer {
+  background:var(--dark); border-top:1px solid var(--border);
+  padding:2.5rem 5%; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;
+}
+.footer-logo { font-family:'Cormorant Garamond',serif; font-size:1.2rem; font-weight:300; letter-spacing:4px; color:var(--white); text-decoration:none; text-transform:uppercase; }
+.footer-logo span { color:var(--gold); }
+.footer-text { color:var(--gray); font-size:.75rem; letter-spacing:1px; }
+@media (max-width:700px) { footer { flex-direction:column; text-align:center; } }
+</style>
+<script>
+/* SLIKE — važan je samo broj; nastavak (.jpg, .jpeg, .png, .webp...) se pronalazi sam.
+   Kad se nađe nastavak koji radi, on se prvi proba za sve ostale slike. */
+var IMG_BASE='/jevrosime/images/';
+var IMG_EXTS=['jpg','jpeg','JPG','JPEG','png','PNG','webp','WEBP'];
+var imgFound={};   /* broj -> adresa koja radi */
+var goodExt=null;
+function extOf(u){ var m=(u||'').match(/\.([A-Za-z]+)(\?.*)?$/); return m?m[1]:null; }
+function extOrder(){ var a=IMG_EXTS.slice(); if(goodExt){ a.splice(a.indexOf(goodExt),1); a.unshift(goodExt); } return a; }
+function imgOk(img){
+  if(!img.naturalWidth) return;
+  var n=img.getAttribute('data-n'); if(!n) return;
+  imgFound[n]=img.src; goodExt=extOf(img.src)||goodExt;
+  img.classList.add('loaded');
+  /* ista slika na drugim mestima (naslovna = slika 1 iz galerije) */
+  var same=document.querySelectorAll('img[data-n="'+n+'"]');
+  for(var i=0;i<same.length;i++){ var o=same[i]; if(o!==img && !(o.complete && o.naturalWidth>0)){ o.setAttribute('data-tried',''); o.src=img.src; } }
+  if(img.id==='lightbox-img'){ var lb=document.getElementById('lightbox'); if(lb) lb.classList.remove('loading'); }
+}
+function fixImg(img){
+  var n=img.getAttribute('data-n'); if(!n) return;
+  if(imgFound[n] && img.src!==imgFound[n]){ img.src=imgFound[n]; return; }
+  var tried=(img.getAttribute('data-tried')||'').split(',').filter(Boolean);
+  var cur=extOf(img.src); if(cur && tried.indexOf(cur)<0) tried.push(cur);
+  img.setAttribute('data-tried',tried.join(','));
+  var next=extOrder().filter(function(e){ return tried.indexOf(e)<0; })[0];
+  if(!next){ if(img.id==='lightbox-img'){ var lb=document.getElementById('lightbox'); if(lb) lb.classList.remove('loading'); } return; }
+  img.src=IMG_BASE+n+'.'+next;
+}
+function loadImg(img,n){
+  img.setAttribute('data-n',n); img.setAttribute('data-tried','');
+  img.src=imgFound[n] || (IMG_BASE+n+'.'+(goodExt||'jpg'));
+}
+/* VIDEO: ako nema slike video-poster, koristi se slika 1 */
+function posterFallback(img){
+  img.onerror=function(){ fixImg(img); };
+  img.onload=function(){ imgOk(img); };
+  loadImg(img,'1');
+}
+</script>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-logo">Majke Jevrosime</div>
+</nav>
+
+<div class="breadcrumb">
+  Početna · Nekretnine · Majke Jevrosime, Stari grad
+</div>
+
+<!-- HERO -->
+<section class="prop-hero">
+  <div class="prop-badge" onclick="toggleStanModal()">Na prodaju</div>
+  <div class="stan-modal-overlay" id="stanModalOverlay" onclick="toggleStanModal()">
+    <div class="stan-modal-box">Stan</div>
+  </div>
+  <h1 class="prop-title">Majke Jevrosime, Skupština, Stari grad — 3.0 (trosoban) stan od 69 m²</h1>
+  <div class="prop-loc">📍 <span>Stari grad</span> · Majke Jevrosime, Skupština</div>
+
+  <div class="prop-main-img" onclick="openLightbox(0)">
+    <img id="hero-img" src="/jevrosime/images/1.jpg" data-n="1" onload="imgOk(this)" onerror="fixImg(this)" loading="eager" fetchpriority="high" decoding="async" alt="Majke Jevrosime, Stari grad — lux trosoban stan, fotografija 1">
+  </div>
+
+  <div class="prop-price-row">
+    <div>
+      <div class="prop-price">375.000 €</div>
+      <div class="prop-price-sqm">5.435 €/m²</div>
+    </div>
+    <div class="prop-btns">
+    </div>
+  </div>
+</section>
+
+<!-- SPECS -->
+<div class="prop-specs">
+  <div class="spec-box"><div class="ic">📐</div><div class="val">69 m²</div><div class="lbl">Površina</div></div>
+  <div class="spec-box"><div class="ic">🛏</div><div class="val">3.0 (trosoban)</div><div class="lbl">Struktura</div></div>
+  <div class="spec-box"><div class="ic">🏢</div><div class="val">4/4</div><div class="lbl">Sprat</div></div>
+  <div class="spec-box"><div class="ic">🔥</div><div class="val">Centralno grejanje</div><div class="lbl">Grejanje</div></div>
+  <div class="spec-box"><div class="ic">🏗</div><div class="val">Stara gradnja</div><div class="lbl">Vrsta gradnje</div></div>
+  <div class="spec-box"><div class="ic">✅</div><div class="val">Lux</div><div class="lbl">Stanje</div></div>
+</div>
+
+<!-- FEATURES -->
+<section id="prop-features">
+  <div class="section-eyebrow">Zašto ovaj stan</div>
+  <h2 class="section-title">Ono što ovaj stan<br><em>izdvaja od drugih</em></h2>
+  <div class="feat-grid">
+    <div class="feat-card">
+      <div class="feat-ic">📍</div>
+      <div class="feat-title">Mir u samom centru Beograda</div>
+      <div class="feat-desc">Mirna ulica u jednom od najatraktivnijih delova Starog grada, uz restorane, prodavnice, škole, kulturne ustanove, poslovne sadržaje i gradski prevoz.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-ic">🛏</div>
+      <div class="feat-title">Dve spavaće sobe i dva kupatila</div>
+      <div class="feat-desc">Dve zasebne spavaće sobe i dva kupatila, od kojih jedno pripada spavaćoj sobi — visok nivo privatnosti, retkost kod stanova ove kvadrature.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-ic">✨</div>
+      <div class="feat-title">Kompletno renoviran, lux uređenje</div>
+      <div class="feat-desc">Potpuno nove instalacije, španska granitna keramika, senzorsko upravljanje osvetljenjem i roletnama, ugradni plakari, bela tehnika i kompletan nameštaj.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-ic">🔥</div>
+      <div class="feat-title">Podno i centralno grejanje</div>
+      <div class="feat-desc">Podno grejanje sa daljinskom regulacijom, centralno grejanje, inverter klima, zasebni bojleri u svakom kupatilu i odlična zvučna i toplotna izolacija.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-ic">📈</div>
+      <div class="feat-title">Već izdat — 1.150 € mesečno</div>
+      <div class="feat-desc">Stan je trenutno izdat po ceni od 1.150 € mesečno, što uz nastavak izdavanja bez prekida donosi 13.800 € godišnje.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-ic">🏛</div>
+      <div class="feat-title">Salonski karakter stare gradnje</div>
+      <div class="feat-desc">Poslednji, četvrti sprat zgrade stare gradnje, sa kaminom i francuskim balkonom — spoj salonskog karaktera i savremenog luksuza.</div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="prop-gallery">
+  <div class="section-eyebrow">Fotografije</div>
+  <h2 class="section-title">Galerija <em>fotografija</em></h2>
+  <div class="gal-grid" id="galGrid">
+    <div onclick="openLightbox(0)"><img src="/jevrosime/images/1.jpg" data-n="1" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 1" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(1)"><img src="/jevrosime/images/2.jpg" data-n="2" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 2" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(2)"><img src="/jevrosime/images/3.jpg" data-n="3" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 3" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(3)"><img src="/jevrosime/images/4.jpg" data-n="4" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 4" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(4)"><img src="/jevrosime/images/5.jpg" data-n="5" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 5" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(5)"><img src="/jevrosime/images/6.jpg" data-n="6" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 6" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(6)"><img src="/jevrosime/images/7.jpg" data-n="7" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 7" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(7)"><img src="/jevrosime/images/8.jpg" data-n="8" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 8" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(8)"><img src="/jevrosime/images/9.jpg" data-n="9" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 9" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(9)"><img src="/jevrosime/images/10.jpg" data-n="10" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 10" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(10)"><img src="/jevrosime/images/11.jpg" data-n="11" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 11" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(11)"><img src="/jevrosime/images/12.jpg" data-n="12" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 12" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(12)" class="gal-extra"><img src="/jevrosime/images/13.jpg" data-n="13" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 13" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(13)" class="gal-extra"><img src="/jevrosime/images/14.jpg" data-n="14" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 14" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(14)" class="gal-extra"><img src="/jevrosime/images/15.jpg" data-n="15" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 15" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(15)" class="gal-extra"><img src="/jevrosime/images/16.jpg" data-n="16" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 16" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(16)" class="gal-extra"><img src="/jevrosime/images/17.jpg" data-n="17" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 17" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(17)" class="gal-extra"><img src="/jevrosime/images/18.jpg" data-n="18" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 18" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(18)" class="gal-extra"><img src="/jevrosime/images/19.jpg" data-n="19" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 19" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(19)" class="gal-extra"><img src="/jevrosime/images/20.jpg" data-n="20" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 20" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(20)" class="gal-extra"><img src="/jevrosime/images/21.jpg" data-n="21" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 21" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(21)" class="gal-extra"><img src="/jevrosime/images/22.jpg" data-n="22" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 22" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(22)" class="gal-extra"><img src="/jevrosime/images/23.jpg" data-n="23" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 23" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(23)" class="gal-extra"><img src="/jevrosime/images/24.jpg" data-n="24" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 24" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(24)" class="gal-extra"><img src="/jevrosime/images/25.jpg" data-n="25" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 25" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(25)" class="gal-extra"><img src="/jevrosime/images/26.jpg" data-n="26" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 26" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(26)" class="gal-extra"><img src="/jevrosime/images/27.jpg" data-n="27" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 27" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(27)" class="gal-extra"><img src="/jevrosime/images/28.jpg" data-n="28" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 28" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(28)" class="gal-extra"><img src="/jevrosime/images/29.jpg" data-n="29" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 29" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(29)" class="gal-extra"><img src="/jevrosime/images/30.jpg" data-n="30" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 30" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(30)" class="gal-extra"><img src="/jevrosime/images/31.jpg" data-n="31" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 31" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(31)" class="gal-extra"><img src="/jevrosime/images/32.jpg" data-n="32" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 32" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(32)" class="gal-extra"><img src="/jevrosime/images/33.jpg" data-n="33" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 33" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(33)" class="gal-extra"><img src="/jevrosime/images/34.jpg" data-n="34" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 34" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(34)" class="gal-extra"><img src="/jevrosime/images/35.jpg" data-n="35" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 35" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(35)" class="gal-extra"><img src="/jevrosime/images/36.jpg" data-n="36" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 36" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(36)" class="gal-extra"><img src="/jevrosime/images/37.jpg" data-n="37" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 37" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(37)" class="gal-extra"><img src="/jevrosime/images/38.jpg" data-n="38" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 38" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(38)" class="gal-extra"><img src="/jevrosime/images/39.jpg" data-n="39" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 39" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(39)" class="gal-extra"><img src="/jevrosime/images/40.jpg" data-n="40" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 40" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(40)" class="gal-extra"><img src="/jevrosime/images/41.jpg" data-n="41" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 41" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(41)" class="gal-extra"><img src="/jevrosime/images/42.jpg" data-n="42" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 42" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(42)" class="gal-extra"><img src="/jevrosime/images/43.jpg" data-n="43" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 43" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(43)" class="gal-extra"><img src="/jevrosime/images/44.jpg" data-n="44" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 44" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(44)" class="gal-extra"><img src="/jevrosime/images/45.jpg" data-n="45" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 45" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(45)" class="gal-extra"><img src="/jevrosime/images/46.jpg" data-n="46" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 46" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(46)" class="gal-extra"><img src="/jevrosime/images/47.jpg" data-n="47" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 47" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(47)" class="gal-extra"><img src="/jevrosime/images/48.jpg" data-n="48" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 48" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(48)" class="gal-extra"><img src="/jevrosime/images/49.jpg" data-n="49" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 49" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(49)" class="gal-extra"><img src="/jevrosime/images/50.jpg" data-n="50" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 50" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(50)" class="gal-extra"><img src="/jevrosime/images/51.jpg" data-n="51" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 51" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(51)" class="gal-extra"><img src="/jevrosime/images/52.jpg" data-n="52" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 52" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(52)" class="gal-extra"><img src="/jevrosime/images/53.jpg" data-n="53" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 53" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(53)" class="gal-extra"><img src="/jevrosime/images/54.jpg" data-n="54" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 54" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(54)" class="gal-extra"><img src="/jevrosime/images/55.jpg" data-n="55" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 55" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(55)" class="gal-extra"><img src="/jevrosime/images/56.jpg" data-n="56" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 56" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(56)" class="gal-extra"><img src="/jevrosime/images/57.jpg" data-n="57" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 57" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(57)" class="gal-extra"><img src="/jevrosime/images/58.jpg" data-n="58" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 58" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(58)" class="gal-extra"><img src="/jevrosime/images/59.jpg" data-n="59" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 59" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(59)" class="gal-extra"><img src="/jevrosime/images/60.jpg" data-n="60" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 60" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(60)" class="gal-extra"><img src="/jevrosime/images/61.jpg" data-n="61" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 61" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(61)" class="gal-extra"><img src="/jevrosime/images/62.jpg" data-n="62" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 62" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(62)" class="gal-extra"><img src="/jevrosime/images/63.jpg" data-n="63" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 63" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(63)" class="gal-extra"><img src="/jevrosime/images/64.jpg" data-n="64" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 64" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(64)" class="gal-extra"><img src="/jevrosime/images/65.jpg" data-n="65" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 65" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(65)" class="gal-extra"><img src="/jevrosime/images/66.jpg" data-n="66" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 66" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(66)" class="gal-extra"><img src="/jevrosime/images/67.jpg" data-n="67" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 67" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(67)" class="gal-extra"><img src="/jevrosime/images/68.jpg" data-n="68" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 68" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(68)" class="gal-extra"><img src="/jevrosime/images/69.jpg" data-n="69" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 69" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(69)" class="gal-extra"><img src="/jevrosime/images/70.jpg" data-n="70" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 70" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(70)" class="gal-extra"><img src="/jevrosime/images/71.jpg" data-n="71" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 71" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(71)" class="gal-extra"><img src="/jevrosime/images/72.jpg" data-n="72" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 72" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(72)" class="gal-extra"><img src="/jevrosime/images/73.jpg" data-n="73" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 73" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(73)" class="gal-extra"><img src="/jevrosime/images/74.jpg" data-n="74" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 74" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(74)" class="gal-extra"><img src="/jevrosime/images/75.jpg" data-n="75" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 75" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(75)" class="gal-extra"><img src="/jevrosime/images/76.jpg" data-n="76" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 76" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(76)" class="gal-extra"><img src="/jevrosime/images/77.jpg" data-n="77" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 77" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(77)" class="gal-extra"><img src="/jevrosime/images/78.jpg" data-n="78" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 78" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(78)" class="gal-extra"><img src="/jevrosime/images/79.jpg" data-n="79" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 79" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(79)" class="gal-extra"><img src="/jevrosime/images/80.jpg" data-n="80" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 80" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(80)" class="gal-extra"><img src="/jevrosime/images/81.jpg" data-n="81" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 81" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(81)" class="gal-extra"><img src="/jevrosime/images/82.jpg" data-n="82" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 82" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(82)" class="gal-extra"><img src="/jevrosime/images/83.jpg" data-n="83" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 83" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(83)" class="gal-extra"><img src="/jevrosime/images/84.jpg" data-n="84" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 84" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(84)" class="gal-extra"><img src="/jevrosime/images/85.jpg" data-n="85" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 85" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(85)" class="gal-extra"><img src="/jevrosime/images/86.jpg" data-n="86" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 86" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(86)" class="gal-extra"><img src="/jevrosime/images/87.jpg" data-n="87" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 87" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(87)" class="gal-extra"><img src="/jevrosime/images/88.jpg" data-n="88" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 88" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(88)" class="gal-extra"><img src="/jevrosime/images/89.jpg" data-n="89" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 89" loading="lazy" decoding="async"></div>
+    <div onclick="openLightbox(89)" class="gal-extra"><img src="/jevrosime/images/90.jpg" data-n="90" onload="imgOk(this)" onerror="fixImg(this)" alt="Stan u ulici Majke Jevrosime — fotografija 90" loading="lazy" decoding="async"></div>
+  </div>
+  <div class="gal-more-wrap">
+    <button class="gal-more-btn" id="galMoreBtn" onclick="toggleGallery()">Prikaži sve fotografije (90)</button>
+  </div>
+
+  <div class="video-wrap">
+    <div class="section-eyebrow">Video</div>
+    <h2 class="section-title">Video <em>obilazak stana</em></h2>
+    <a class="video-thumb" href="https://drive.google.com/file/d/1TpfqsrDPyj-d36jlrZIPBe_Hm44exIC0/view?usp=drivesdk" target="_blank" rel="noopener">
+      <img src="/jevrosime/images/video-poster.jpg" alt="Video obilazak stana u ulici Majke Jevrosime" loading="lazy" onerror="posterFallback(this)">
+      <span class="play-btn">▶</span>
+    </a>
+    <p class="video-note">Video se otvara putem Google drive-a - možete da koristite bilo koji Google nalog za pregled</p>
+  </div>
+</section>
+
+<!-- OPIS + KARAKTERISTIKE -->
+<section id="prop-details">
+  <div>
+    <div class="section-eyebrow">Opis nekretnine</div>
+    <h2 class="section-title">Sve što treba<br><em>da znate</em></h2>
+    <div class="prop-desc">
+      <p class="desc-lead">MAJKE JEVROSIME – EKSKLUZIVAN LUX STAN U STROGOM CENTRU BEOGRADA</p>
+      <p class="desc-sub">69 m² &nbsp;|&nbsp; DVE SPAVAĆE SOBE &nbsp;|&nbsp; DVA KUPATILA</p>
+      <h3>Retko u ponudi – luksuzan, kompletno opremljen stan na izuzetnoj lokaciji Starog grada!</h3>
+      <p>Na prodaju izuzetno lepo uređen, kompletno renoviran i potpuno opremljen <strong>trosoban stan</strong> u ulici Majke Jevrosime, u samom srcu Beograda.</p>
+      <p>Stan ima <strong>realnu površinu od 69 m²</strong>, dok je u katastru uknjižen na 63 m². Uknjižen je 1/1 na ime vlasnika.</p>
+      <p>Smešten je u zgradi stare gradnje, na <strong>poslednjem, četvrtom spratu</strong>, u mirnom delu strogog centra grada. Posebnu vrednost ove nekretnine čini spoj prestižne lokacije, salonskog karaktera stare gradnje, savremenog luksuza i izuzetno funkcionalnog rasporeda.</p>
+
+      <h3>Funkcionalan raspored – dve spavaće sobe i dva kupatila</h3>
+      <p>Stan je pažljivo organizovan kako bi svaki kvadratni metar pružio maksimalnu funkcionalnost i komfor. Sastoji se od:</p>
+      <ul>
+        <li>Dnevnog boravka sa trpezarijskim delom</li>
+        <li>Kompletno opremljene kuhinje</li>
+        <li>Dve zasebne spavaće sobe</li>
+        <li>Dva kupatila, od kojih jedno pripada spavaćoj sobi</li>
+        <li>Predsoblja i komunikacionog prostora</li>
+      </ul>
+      <p>Dve spavaće sobe i dva kupatila predstavljaju posebnu prednost, pružajući visok nivo privatnosti i udobnosti, što je retkost kod stanova ove kvadrature.</p>
+
+      <h3>Luksuzno uređenje i savremena oprema</h3>
+      <p>Stan je kompletno renoviran, sa potpuno novim instalacijama, kvalitetnim materijalima i savremenim sistemima koji pružaju visok nivo komfora. Opremljen je:</p>
+      <ul>
+        <li>Podnim grejanjem sa daljinskom regulacijom</li>
+        <li>Centralnim grejanjem</li>
+        <li>Inverter klima uređajem</li>
+        <li>Odličnom zvučnom i toplotnom izolacijom</li>
+        <li>Zasebnim bojlerima u svakom kupatilu</li>
+        <li>Kvalitetnom španskom granitnom keramikom</li>
+        <li>Senzorskim sistemima za osvetljenje i upravljanje roletnama</li>
+        <li>Kompletno opremljenom kuhinjom</li>
+        <li>Ugradnim plakarima</li>
+        <li>Belom tehnikom i kompletnim nameštajem</li>
+      </ul>
+      <p>Svaki detalj enterijera osmišljen je tako da spoji estetiku, funkcionalnost i svakodnevni komfor. Stan se prodaje <strong>potpuno namešten i opremljen</strong>, bez potrebe za dodatnim ulaganjima.</p>
+
+      <h3>Izuzetna lokacija – mir u samom centru Beograda</h3>
+      <p>Ulica Majke Jevrosime nalazi se u jednom od najatraktivnijih delova Starog grada.</p>
+      <p>Stan je pozicioniran u mirnoj ulici, a istovremeno u neposrednoj blizini svih sadržaja važnih za kvalitetan gradski život: restorana, prodavnica, škola, kulturnih ustanova, poslovnih sadržaja i gradskog prevoza. Idealna kombinacija centralne lokacije i mirnog okruženja čini ovu nekretninu posebno privlačnom za život.</p>
+
+      <h3>Odlična investicija – stan je već izdat!</h3>
+      <p>Stan je trenutno <strong>izdat po ceni od 1.150 € mesečno</strong>.</p>
+      <p>Budući vlasnik koji nema nameru da se useli može da nastavi sa izdavanjem po postojećoj ceni i ostvari prihod od <strong>13.800 € godišnje</strong>, pod pretpostavkom da se izdavanje nastavi bez prekida. To znači da kupac ne mora da traži zakupca niti da ulaže u dodatno opremanje, već može da preuzme nekretninu koja je već u funkciji izdavanja.</p>
+      <p>Sa druge strane, stan predstavlja odličan izbor i za kupce koji traže kvalitetan, potpuno opremljen dom u samom centru Beograda.</p>
+
+      <h3>Uredna dokumentacija – moguća kupovina putem stambenog kredita</h3>
+      <ul>
+        <li>Uknjižen 1/1 na ime vlasnika.</li>
+        <li>Površina upisana u katastar: 63 m².</li>
+        <li>Realna površina stana: 69 m².</li>
+        <li>Stan je trenutno pod hipotekom.</li>
+        <li>Moguća kupovina putem stambenog kredita, uz odgovarajuću proceduru banke i regulisanje postojeće hipoteke.</li>
+      </ul>
+
+      <h3>Dodatne pogodnosti</h3>
+      <ul>
+        <li>Četvrti sprat od ukupno četiri</li>
+        <li>Podrum</li>
+        <li>Francuski balkon</li>
+        <li>Kamin</li>
+        <li>Interfon</li>
+        <li>Video-nadzor</li>
+        <li>Mogućnost zamene za odgovarajuću nekretninu</li>
+      </ul>
+
+      <p class="desc-price">Cena: 375.000 €</p>
+      <p>Majke Jevrosime – 69 m² realne površine, dve spavaće sobe, dva kupatila, luksuzno uređenje i prihod od izdavanja od 1.150 € mesečno.</p>
+      <p>Retka prilika za kupovinu kvalitetne nekretnine na prestižnoj lokaciji, bilo da tražite dom u centru Beograda ili investiciju koja već donosi prihod.</p>
+    </div>
+
+    <div class="section-eyebrow" style="margin-top:3rem;">Karakteristike</div>
+    <h2 class="section-title" style="font-size:1.8rem;">Osnovne <em>karakteristike</em></h2>
+    <div class="char-table">
+      <div class="char-row"><span class="k">Grad</span><span class="v">Beograd</span></div>
+      <div class="char-row"><span class="k">Opština</span><span class="v">Stari grad</span></div>
+      <div class="char-row"><span class="k">Deo grada</span><span class="v">Skupština</span></div>
+      <div class="char-row"><span class="k">Ulica</span><span class="v">Majke Jevrosime</span></div>
+      <div class="char-row"><span class="k">Nekretnina</span><span class="v">Stan</span></div>
+      <div class="char-row"><span class="k">Površina</span><span class="v">69 m²</span></div>
+      <div class="char-row"><span class="k">Struktura</span><span class="v">3.0 (trosoban)</span></div>
+      <div class="char-row"><span class="k">Sprat</span><span class="v">4. od ukupno 4</span></div>
+      <div class="char-row"><span class="k">Vrsta gradnje</span><span class="v">Stara gradnja</span></div>
+      <div class="char-row"><span class="k">Stanje</span><span class="v">Lux</span></div>
+      <div class="char-row"><span class="k">Grejanje</span><span class="v">Centralno grejanje</span></div>
+      <div class="char-row"><span class="k">Mesečne režije</span><span class="v">150 €</span></div>
+      <div class="char-row"><span class="k">Dokumentacija</span><span class="v">Uknjižen</span></div>
+      <div class="char-row"><span class="k">Drugo</span><span class="v">Salonski, Francuski balkon, Klima, Podrum, Interfon, Video nadzor, Kamin</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOKACIJA -->
+<section id="prop-map">
+  <div class="section-eyebrow">Lokacija</div>
+  <h2 class="section-title">Gde se <em>nalazi</em></h2>
+  <div class="map-wrap">
+    <iframe src="https://www.google.com/maps?q=Majke+Jevrosime,+Stari+grad,+Beograd,+Srbija&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Majke Jevrosime</div>
+  <div class="footer-text">© 2026 Dobra prilika Nekretnine</div>
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <button class="lightbox-nav lightbox-prev" onclick="navLightbox(-1)">‹</button>
+  <img id="lightbox-img" alt="Fotografija stana" onload="imgOk(this)" onerror="fixImg(this)" draggable="false">
+  <button class="lightbox-nav lightbox-next" onclick="navLightbox(1)">›</button>
+  <div class="lightbox-counter" id="lightbox-counter"></div>
+</div>
+
+<script>
+var TOTAL = 90;
+var lbIndex = 0;
+var lb = document.getElementById('lightbox');
+var lbImg = document.getElementById('lightbox-img');
+
+function toggleGallery() {
+  var g = document.getElementById('galGrid');
+  var b = document.getElementById('galMoreBtn');
+  var open = g.classList.toggle('show-all');
+  b.textContent = open ? 'Prikaži manje fotografija' : 'Prikaži sve fotografije (90)';
+  if (!open) document.getElementById('prop-gallery').scrollIntoView({ behavior:'smooth' });
+}
+
+function toggleStanModal() {
+  document.getElementById('stanModalOverlay').classList.toggle('active');
+}
+
+function openLightbox(i) {
+  lbIndex = i;
+  lbImg.style.transition = 'none'; lbImg.style.transform = ''; lbImg.style.opacity = '';
+  updateLightbox();
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  lb.classList.remove('open', 'loading');
+  lbImg.style.transform = ''; lbImg.style.opacity = '';
+  document.body.style.overflow = '';
+}
+function navLightbox(dir) {
+  lbIndex = (lbIndex + dir + TOTAL) % TOTAL;
+  updateLightbox();
+}
+function preloadNum(n) {
+  if (imgFound[n]) { var p = new Image(); p.src = imgFound[n]; return; }
+  var g = document.querySelector('.gal-grid img[data-n="'+n+'"]');
+  if (g && g.loading === 'lazy') g.loading = 'eager';
+}
+function updateLightbox() {
+  var n = String(lbIndex + 1);
+  if (!imgFound[n]) lb.classList.add('loading'); else lb.classList.remove('loading');
+  loadImg(lbImg, n);
+  document.getElementById('lightbox-counter').textContent = (lbIndex+1) + " / " + TOTAL;
+  /* unapred učitaj susedne slike da listanje bude bez čekanja */
+  preloadNum(((lbIndex + 1) % TOTAL) + 1);
+  preloadNum(((lbIndex - 1 + TOTAL) % TOTAL) + 1);
+}
+lb.addEventListener('click', function(e){
+  if (e.target === lb) closeLightbox();
+});
+document.addEventListener('keydown', function(e){
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') navLightbox(-1);
+  if (e.key === 'ArrowRight') navLightbox(1);
+});
+
+/* SWIPE — slika prati prst; levo/desno menja sliku, povlačenje nadole zatvara */
+var tStartX = 0, tStartY = 0, tDX = 0, tDY = 0, tTime = 0, tAxis = null, tActive = false, tBusy = false;
+lb.addEventListener('touchstart', function(e){
+  if (e.touches.length !== 1 || tBusy) { tActive = false; return; }
+  if (e.target.closest && e.target.closest('button')) { tActive = false; return; }
+  tActive = true; tAxis = null; tDX = 0; tDY = 0; tTime = Date.now();
+  tStartX = e.touches[0].clientX; tStartY = e.touches[0].clientY;
+  lbImg.style.transition = 'none';
+}, { passive:true });
+lb.addEventListener('touchmove', function(e){
+  if (!tActive) return;
+  if (e.touches.length !== 1) { tActive = false; resetImg(); return; }
+  tDX = e.touches[0].clientX - tStartX;
+  tDY = e.touches[0].clientY - tStartY;
+  if (!tAxis && (Math.abs(tDX) > 8 || Math.abs(tDY) > 8)) tAxis = Math.abs(tDX) > Math.abs(tDY) ? 'x' : 'y';
+  if (tAxis === 'x') {
+    e.preventDefault();
+    lbImg.style.transform = 'translateX(' + tDX + 'px)';
+  } else if (tAxis === 'y') {
+    e.preventDefault();
+    var d = Math.max(0, tDY);
+    lbImg.style.transform = 'translateY(' + d + 'px) scale(' + (1 - Math.min(d/1500, .15)) + ')';
+    lbImg.style.opacity = String(1 - Math.min(d/500, .6));
+  }
+}, { passive:false });
+lb.addEventListener('touchend', function(){
+  if (!tActive) return;
+  tActive = false;
+  var dt = Date.now() - tTime;
+  var w = window.innerWidth;
+  var flick = dt < 300 && Math.abs(tDX) > 30;
+  if (tAxis === 'x' && (Math.abs(tDX) > w * 0.18 || flick)) {
+    var dir = tDX < 0 ? 1 : -1;
+    tBusy = true;
+    lbImg.style.transition = 'transform .2s ease-out, opacity .2s ease-out';
+    lbImg.style.transform = 'translateX(' + (-dir * w) + 'px)';
+    lbImg.style.opacity = '0';
+    setTimeout(function(){
+      lbImg.style.transition = 'none';
+      lbImg.style.transform = 'translateX(' + (dir * w * 0.35) + 'px)';
+      navLightbox(dir);
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){
+        lbImg.style.transition = 'transform .25s ease-out, opacity .25s ease-out';
+        lbImg.style.transform = '';
+        lbImg.style.opacity = '';
+        setTimeout(function(){ tBusy = false; }, 250);
+      }); });
+    }, 200);
+  } else if (tAxis === 'y' && tDY > 110) {
+    closeLightbox();
+  } else {
+    resetImg();
+  }
+}, { passive:true });
+lb.addEventListener('touchcancel', function(){ tActive = false; resetImg(); }, { passive:true });
+function resetImg(){
+  lbImg.style.transition = 'transform .25s ease-out, opacity .25s ease-out';
+  lbImg.style.transform = ''; lbImg.style.opacity = '';
+}
+
+/* NASLOVNA SLIKA — sigurnosna provera: ako se nije prikazala, pokušaj ponovo */
+function heroCheck(){
+  var h = document.getElementById('hero-img');
+  if (!h || (h.complete && h.naturalWidth > 0)) { if (h) h.classList.add('loaded'); return; }
+  if (h.complete) { h.setAttribute('data-tried',''); loadImg(h, '1'); }
+}
+document.querySelectorAll('img[data-n]').forEach(function(img){
+  if (img.complete && img.naturalWidth > 0) imgOk(img);
+});
+setTimeout(heroCheck, 1500);
+window.addEventListener('load', function(){
+  heroCheck();
+  /* posle naslovne, učitaj unapred samo prvih 12 slika iz galerije (ostale kad se prikažu) */
+  setTimeout(function(){
+    document.querySelectorAll('.gal-grid > div:not(.gal-extra) img').forEach(function(g){ g.loading = 'eager'; });
+  }, 800);
+});
+window.addEventListener('pageshow', heroCheck);
+</script>
+
+</body>
+</html>
